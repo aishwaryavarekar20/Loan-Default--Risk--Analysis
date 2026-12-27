@@ -1,7 +1,5 @@
 # Loan Default Analysis Dashboard
 
-### Dashboard Link : [https://app.powerbi.com/links/Bwfzz8543F?ctid=a1b9280f-76c4-4299-8db8-c1f4804d5801&pbi_source=linkShare]
-
 ## Problem Statement
 
 This dashboard helps a lender understand its loan portfolio. It shows how loan amounts are spread across loan purposes, employment types, age groups, credit score categories, education levels and income brackets, and how default rates have changed over time. With these views, the lender can see where defaults concentrate and where risk is building up.
