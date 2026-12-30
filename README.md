@@ -57,6 +57,16 @@ Dashboard 3
 | YoY Default Amount Change | Year-over-year change in defaulted loan value |
 | YTD Loan Amount | Year-to-date loan value, split by credit score and marital status |
 
+## Features
+
+- **Loan distribution views:** See how loan amounts are spread across loan purpose, employment type, age group, credit score, education, and income bracket.
+- **Default rate analysis:** Compare default rates by employment type and year to find where defaults concentrate.
+- **Year-over-year tracking:** Monitor changes in total loan amount and defaulted loan amount from one year to the next.
+- **Credit and demographic breakdowns:** Compare median loan size by credit score and average loan size by age group, with marital status and dependents shown in the adult segments.
+- **Income and employment comparison:** Compare average income across employment types to see how earnings differ between groups.
+- **Drill-down analysis:** Use the decomposition tree to break down loan amounts by income bracket and employment type.
+- **Interactive filtering:** Use slicers and cross-filtering to focus on a specific segment or time period.
+
 ## Tools Used
 
 | Tool | Purpose |
